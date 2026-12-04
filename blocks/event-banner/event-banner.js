@@ -2,17 +2,25 @@ import {
   a, div, h2, p,
 } from '../../scripts/dom-helpers.js';
 import {
-  decorateLinks, formatDate, getData, unixDateToString,
+  decorateLinks, formatDate, unixDateToString,
 } from '../../scripts/scripts.min.js';
 import { createOptimizedPicture, getMetadata, toClassName } from '../../scripts/lib-franklin.min.js';
 import { decorateSocialIcons, socialShareBlock } from '../social-share/social-share.js';
 import { formatEventDateRange, normalizeDate } from '../../scripts/list.js';
 import { compareEvents } from '../events/events.js';
 
-/* get latest events */
-async function latestEvents() {
-  const { events } = await getData();
-  return events.sort(compareEvents);
+/* get all events, including past ones */
+async function fetchAllEvents() {
+  try {
+    const response = await fetch('/query-index.json?sheet=events');
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const json = await response.json();
+    return json.data || [];
+  } catch (error) {
+    // eslint-disable-next-line no-console
+    console.error('event-banner: could not load events', error);
+    return [];
+  }
 }
 
 /* html of event banner */
@@ -53,27 +61,32 @@ export function createEventBanner(eventObj, isFeaturedBanner = false) {
 
 export default async function decorate(block) {
   block.parentElement.parentElement.classList.add('no-padding-top', 'no-padding-bottom');
-  const featuredEventPath = new URL(block.querySelector('a').href).pathname;
-  const isFeaturedEventBanner = block?.classList?.contains('featured');
-  let eventObj;
+  if (!block.classList.contains('featured')) return;
 
-  if (isFeaturedEventBanner) {
-    const currentYearEvents = await latestEvents();
-    eventObj = currentYearEvents.find((event) => event.path === featuredEventPath);
+  const link = block.querySelector('a');
+  const featuredPath = link ? new URL(link.href).pathname : null;
 
-    if (!eventObj) {
-      const [ftEvent] = currentYearEvents;
-      eventObj = ftEvent;
-    }
+  const events = await fetchAllEvents();
+  const match = events.find((event) => event.path === featuredPath)
+    || events
+      .filter((event) => event.eventEnd * 1000 > Date.now())
+      .sort(compareEvents)[0];
 
-    const startFormatDate = formatDate(unixDateToString(eventObj?.eventStart));
-    const endFormatDate = formatDate(unixDateToString(eventObj?.eventEnd));
-    eventObj.eventStart = startFormatDate;
-    eventObj.eventEnd = endFormatDate;
-    const blockClasses = block?.classList?.value;
-    const eventBanner = createEventBanner(eventObj, isFeaturedEventBanner);
-
-    eventBanner.classList.value = blockClasses;
-    block.replaceWith(eventBanner);
+  if (!match) {
+    console.warn('event-banner: no events found for', featuredPath);
+    block.remove();
+    return;
   }
+
+  // copy, so the cached event keeps its original timestamps
+  const eventObj = {
+    ...match,
+    eventStart: match.eventStart ? formatDate(unixDateToString(match.eventStart)) : '',
+    eventEnd: match.eventEnd ? formatDate(unixDateToString(match.eventEnd)) : '',
+  };
+
+  const eventBanner = createEventBanner(eventObj, true);
+  eventBanner.classList.add(...block.classList);
+  block.replaceWith(eventBanner);
 }
+
