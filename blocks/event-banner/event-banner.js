@@ -2,7 +2,7 @@ import {
   a, div, h2, p,
 } from '../../scripts/dom-helpers.js';
 import {
-  decorateLinks, formatDate, unixDateToString,
+  decorateLinks, formatDate, getData, unixDateToString,
 } from '../../scripts/scripts.min.js';
 import { createOptimizedPicture, getMetadata, toClassName } from '../../scripts/lib-franklin.min.js';
 import { decorateSocialIcons, socialShareBlock } from '../social-share/social-share.js';
@@ -66,11 +66,18 @@ export default async function decorate(block) {
   const link = block.querySelector('a');
   const featuredPath = link ? new URL(link.href).pathname : null;
 
-  const events = await fetchAllEvents();
-  const match = events.find((event) => event.path === featuredPath)
-    || events
-      .filter((event) => event.eventEnd * 1000 > Date.now())
-      .sort(compareEvents)[0];
+    const data = await getData(); // shared, cached request
+  const upcoming = [...(data?.events || [])].sort(compareEvents);
+
+  let match = upcoming.find((event) => event.path === featuredPath);
+
+  // extra request only if the authored event isn't upcoming
+  if (!match && featuredPath) {
+    const allEvents = await fetchAllEvents();
+    match = allEvents.find((event) => event.path === featuredPath);
+  }
+
+  match = match || upcoming[0];
 
   if (!match) {
     console.warn('event-banner: no events found for', featuredPath);
