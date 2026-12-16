@@ -2991,7 +2991,7 @@
     <coveo:metadata>
       <md_contenttype><![CDATA[  ]]></md_contenttype>
       <md_pagetype>Product</md_pagetype>
-      <md_img>https://www.moleculardevices.com/media_102db8bad7fc61bfbf43fed264cbdf8f38ad8bec2.png</md_img>
+      <md_img>https://www.moleculardevices.com/media_1df28aa8d5917fd4f9fa629e5016c0ca2fad43dd9.png</md_img>
       <md_product><![CDATA[   ]]></md_product>
       <md_application><![CDATA[  ]]></md_application>
       <mdproductsdatacategory><![CDATA[ Clone Screening;Clone Screening|Microbial Screening;Clone Screening|Microbial Screening|Qpix colony pickers ]]></mdproductsdatacategory>
@@ -26365,45 +26365,6 @@
       <md_application><![CDATA[ Drug Discovery and Development;Organoids;3D Cell Models;Organoid Innovation Center;Automated Cell Culture ]]></md_application>
       <mdproductsdatacategory><![CDATA[ Services and Support;Services and Support|High-Content Screening;Services and Support|High-Content Screening|Lab Automation for High Content Screening (HCS);3D Biology;3D Biology|Automated Cell Culture System;3D Biology|Automated Cell Culture System|CellXpress.ai Automated Cell Culture System ]]></mdproductsdatacategory>
       <mdapplicationsdatacategory><![CDATA[ Research Areas;Research Areas|Drug Discovery and Development;3D Biology;3D Biology|Organoids;3D Biology;3D Biology|3D Cell Models;Research Areas;Research Areas|Organoid Innovation Center;Automated Cell Culture;Automated Cell Culture|Automated Cell Culture ]]></mdapplicationsdatacategory>
-      <md_country><![CDATA[  ]]></md_country>
-      <md_lang><![CDATA[  ]]></md_lang>
-      <md_de_title><![CDATA[  ]]></md_de_title>
-      <md_de_desc><![CDATA[  ]]></md_de_desc>
-      <md_de_url><![CDATA[  ]]></md_de_url>
-      <md_zh_title><![CDATA[  ]]></md_zh_title>
-      <md_zh_desc><![CDATA[  ]]></md_zh_desc>
-      <md_zh_url><![CDATA[  ]]></md_zh_url>
-      <md_fr_title><![CDATA[  ]]></md_fr_title>
-      <md_fr_desc><![CDATA[  ]]></md_fr_desc>
-      <md_fr_url><![CDATA[  ]]></md_fr_url>
-      <md_ko_title><![CDATA[  ]]></md_ko_title>
-      <md_ko_desc><![CDATA[  ]]></md_ko_desc>
-      <md_ko_url><![CDATA[  ]]></md_ko_url>
-      <md_it_title><![CDATA[  ]]></md_it_title>
-      <md_it_desc><![CDATA[  ]]></md_it_desc>
-      <md_it_url><![CDATA[  ]]></md_it_url>
-      <md_es_title><![CDATA[  ]]></md_es_title>
-      <md_es_desc><![CDATA[  ]]></md_es_desc>
-      <md_es_url><![CDATA[  ]]></md_es_url>
-      <md_source><![CDATA[  ]]></md_source>
-      <md_geo_assets><![CDATA[  ]]></md_geo_assets>
-    </coveo:metadata>
-    <md_pagesort>1</md_pagesort>
-  </url>
-  <url>
-    <loc>https://www.moleculardevices.com/en/assets/app-note/dd/3d-biology/automated-dispensing-monitoring-and-assay-development-of-hydrogel-based-cellular-models</loc>
-    <lastmod>2022-11-23T00:00:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <coveo:metadata>
-      <md_title><![CDATA[ Automated dispensing, monitoring, and assay development of hydrogel-based cellular models ]]></md_title>
-      <md_contenttype><![CDATA[ Application Note ]]></md_contenttype>
-      <md_pagetype>Resource</md_pagetype>
-      <md_img>https://www.moleculardevices.com/images/resource-icons/application-note.png</md_img>
-      <md_product><![CDATA[ 3D Bioprinting – BAB400 Bioprinter Automation Solution;ImageXpress Micro Confocal system;MetaXpress software  ]]></md_product>
-      <md_application><![CDATA[ 3D Cell Models;Cancer Research Solutions;Cell Imaging & Analysis;Drug Discovery and Development;Organoid Innovation Center;Organoids;Patient-derived organoids (Tumoroids);Spheroids;Stem Cell Research;Disease Modeling;3d Bioprinting ]]></md_application>
-      <mdproductsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Bioprinter;3D Biology|3D Bioprinter|3D Bioprinting – BAB400 Bioprinter Automation Solution;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Micro Confocal system;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|MetaXpress software ]]></mdproductsdatacategory>
-      <mdapplicationsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Cell Models;Research Areas;Research Areas|Cancer Research Solutions;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis;Research Areas;Research Areas|Drug Discovery and Development;Research Areas;Research Areas|Organoid Innovation Center;3D Biology;3D Biology|Organoids;3D Cell Models;3D Cell Models|Patient-derived organoids (Tumoroids);3D Biology;3D Biology|Spheroids;Research Areas;Research Areas|Stem Cell Research;Research Areas;Research Areas|Disease Modeling;3D Biology;3D Biology|3d Bioprinting ]]></mdapplicationsdatacategory>
       <md_country><![CDATA[  ]]></md_country>
       <md_lang><![CDATA[  ]]></md_lang>
       <md_de_title><![CDATA[  ]]></md_de_title>
@@ -57825,45 +57786,6 @@
     <md_pagesort>1</md_pagesort>
   </url>
   <url>
-    <loc>https://www.moleculardevices.com/en/assets/app-note/dd/3d-biology/automating-patient-derived-organoid-high-content-assays</loc>
-    <lastmod>2023-05-29T00:00:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <coveo:metadata>
-      <md_title><![CDATA[ Automating Patient-Derived Organoid (PDO) High-Content Assays ]]></md_title>
-      <md_contenttype><![CDATA[ Application Note ]]></md_contenttype>
-      <md_pagetype>Resource</md_pagetype>
-      <md_img>https://www.moleculardevices.com/images/resource-icons/application-note.png</md_img>
-      <md_product><![CDATA[ 3D Bioprinting – BAB400 Bioprinter Automation Solution;3D Ready Organoid Expansion Service;IN Carta Image Analysis Software  ]]></md_product>
-      <md_application><![CDATA[ 3D Cell Models;Cancer Research Solutions;Cell Imaging & Analysis;Drug Discovery and Development;Organoid Innovation Center;Organoids;Patient-derived organoids (Tumoroids);Spheroids;Stem Cell Research;3d Bioprinting ]]></md_application>
-      <mdproductsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Bioprinter;3D Biology|3D Bioprinter|3D Bioprinting – BAB400 Bioprinter Automation Solution;3D Biology;3D Biology|Organoid Expansion Service;3D Biology|Organoid Expansion Service|3D Ready Organoid Expansion Service;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|IN Carta Image Analysis Software ]]></mdproductsdatacategory>
-      <mdapplicationsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Cell Models;Research Areas;Research Areas|Cancer Research Solutions;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis;Research Areas;Research Areas|Drug Discovery and Development;Research Areas;Research Areas|Organoid Innovation Center;3D Biology;3D Biology|Organoids;3D Cell Models;3D Cell Models|Patient-derived organoids (Tumoroids);3D Biology;3D Biology|Spheroids;Research Areas;Research Areas|Stem Cell Research;3D Biology;3D Biology|3d Bioprinting ]]></mdapplicationsdatacategory>
-      <md_country><![CDATA[  ]]></md_country>
-      <md_lang><![CDATA[  ]]></md_lang>
-      <md_de_title><![CDATA[  ]]></md_de_title>
-      <md_de_desc><![CDATA[  ]]></md_de_desc>
-      <md_de_url><![CDATA[  ]]></md_de_url>
-      <md_zh_title><![CDATA[  ]]></md_zh_title>
-      <md_zh_desc><![CDATA[  ]]></md_zh_desc>
-      <md_zh_url><![CDATA[  ]]></md_zh_url>
-      <md_fr_title><![CDATA[  ]]></md_fr_title>
-      <md_fr_desc><![CDATA[  ]]></md_fr_desc>
-      <md_fr_url><![CDATA[  ]]></md_fr_url>
-      <md_ko_title><![CDATA[  ]]></md_ko_title>
-      <md_ko_desc><![CDATA[  ]]></md_ko_desc>
-      <md_ko_url><![CDATA[  ]]></md_ko_url>
-      <md_it_title><![CDATA[  ]]></md_it_title>
-      <md_it_desc><![CDATA[  ]]></md_it_desc>
-      <md_it_url><![CDATA[  ]]></md_it_url>
-      <md_es_title><![CDATA[  ]]></md_es_title>
-      <md_es_desc><![CDATA[  ]]></md_es_desc>
-      <md_es_url><![CDATA[  ]]></md_es_url>
-      <md_source><![CDATA[  ]]></md_source>
-      <md_geo_assets><![CDATA[  ]]></md_geo_assets>
-    </coveo:metadata>
-    <md_pagesort>1</md_pagesort>
-  </url>
-  <url>
     <loc>https://www.moleculardevices.com/en/assets/app-note/dd/3d-biology/automation-of-3d-intestinal-organoids-culture-with-cellxpress-ai-system</loc>
     <lastmod>2024-04-01T00:00:00.000Z</lastmod>
     <changefreq>daily</changefreq>
@@ -58098,45 +58020,6 @@
     <md_pagesort>1</md_pagesort>
   </url>
   <url>
-    <loc>https://www.moleculardevices.com/en/assets/app-note/dd/3d-biology/matrigel-dome-assays-and-drug-screening-of-colorectal-cancer-organoids</loc>
-    <lastmod>2024-01-15T00:00:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <coveo:metadata>
-      <md_title><![CDATA[ Matrigel dome assay and drug screening of colorectal cancer organoids ]]></md_title>
-      <md_contenttype><![CDATA[ Application Note ]]></md_contenttype>
-      <md_pagetype>Resource</md_pagetype>
-      <md_img>https://www.moleculardevices.com/images/resource-icons/application-note.png</md_img>
-      <md_product><![CDATA[ 3D Bioprinting – BAB400 Bioprinter Automation Solution;ImageXpress Confocal HT.ai;ImageXpress Micro Confocal system;MetaXpress software;3D Ready Organoid Expansion Service  ]]></md_product>
-      <md_application><![CDATA[ 3D Cell Models;Drug Discovery and Development;Organoid Innovation Center;Organoids;Spheroids;Cell Imaging & Analysis;Cancer Research Solutions;3d Bioprinting;Colorectal Cancer (CRC) Organoids ]]></md_application>
-      <mdproductsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Bioprinter;3D Biology|3D Bioprinter|3D Bioprinting – BAB400 Bioprinter Automation Solution;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Confocal HT.ai;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Micro Confocal system;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|MetaXpress software;3D Biology;3D Biology|Organoid Expansion Service;3D Biology|Organoid Expansion Service|3D Ready Organoid Expansion Service ]]></mdproductsdatacategory>
-      <mdapplicationsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Cell Models;Research Areas;Research Areas|Drug Discovery and Development;Research Areas;Research Areas|Organoid Innovation Center;3D Biology;3D Biology|Organoids;3D Biology;3D Biology|Spheroids;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis;Research Areas;Research Areas|Cancer Research Solutions;3D Biology;3D Biology|3d Bioprinting;3D Cell Models;3D Cell Models|Colorectal Cancer (CRC) Organoids ]]></mdapplicationsdatacategory>
-      <md_country><![CDATA[  ]]></md_country>
-      <md_lang><![CDATA[  ]]></md_lang>
-      <md_de_title><![CDATA[  ]]></md_de_title>
-      <md_de_desc><![CDATA[  ]]></md_de_desc>
-      <md_de_url><![CDATA[  ]]></md_de_url>
-      <md_zh_title><![CDATA[  ]]></md_zh_title>
-      <md_zh_desc><![CDATA[  ]]></md_zh_desc>
-      <md_zh_url><![CDATA[  ]]></md_zh_url>
-      <md_fr_title><![CDATA[  ]]></md_fr_title>
-      <md_fr_desc><![CDATA[  ]]></md_fr_desc>
-      <md_fr_url><![CDATA[  ]]></md_fr_url>
-      <md_ko_title><![CDATA[  ]]></md_ko_title>
-      <md_ko_desc><![CDATA[  ]]></md_ko_desc>
-      <md_ko_url><![CDATA[  ]]></md_ko_url>
-      <md_it_title><![CDATA[  ]]></md_it_title>
-      <md_it_desc><![CDATA[  ]]></md_it_desc>
-      <md_it_url><![CDATA[  ]]></md_it_url>
-      <md_es_title><![CDATA[  ]]></md_es_title>
-      <md_es_desc><![CDATA[  ]]></md_es_desc>
-      <md_es_url><![CDATA[  ]]></md_es_url>
-      <md_source><![CDATA[  ]]></md_source>
-      <md_geo_assets><![CDATA[  ]]></md_geo_assets>
-    </coveo:metadata>
-    <md_pagesort>1</md_pagesort>
-  </url>
-  <url>
     <loc>https://www.moleculardevices.com/en/assets/app-note/dd/3d-biology/understanding-organoid-morphology-organoid-size-and-cell-count-from-3d-image-analysis</loc>
     <lastmod>2023-04-17T00:00:00.000Z</lastmod>
     <changefreq>daily</changefreq>
@@ -58150,45 +58033,6 @@
       <md_application><![CDATA[ 3D Cell Models;Cancer Research Solutions;Cell Health: Viability, Proliferation, Cytotoxicity, and Cellular Function;Cell Imaging & Analysis;Drug Discovery and Development;Organoids;Patient-derived organoids (Tumoroids);Spheroids;Stem Cell Research ]]></md_application>
       <mdproductsdatacategory><![CDATA[ Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Confocal HT.ai;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Micro Confocal system;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|MetaXpress software;3D Biology;3D Biology|Organoid Expansion Service;3D Biology|Organoid Expansion Service|3D Ready Organoid Expansion Service ]]></mdproductsdatacategory>
       <mdapplicationsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Cell Models;Research Areas;Research Areas|Cancer Research Solutions;Microplate Readers;Microplate Readers|Cell Health: Viability, Proliferation, Cytotoxicity, and Cellular Function;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis;Research Areas;Research Areas|Drug Discovery and Development;3D Biology;3D Biology|Organoids;3D Cell Models;3D Cell Models|Patient-derived organoids (Tumoroids);3D Biology;3D Biology|Spheroids;Research Areas;Research Areas|Stem Cell Research ]]></mdapplicationsdatacategory>
-      <md_country><![CDATA[  ]]></md_country>
-      <md_lang><![CDATA[  ]]></md_lang>
-      <md_de_title><![CDATA[  ]]></md_de_title>
-      <md_de_desc><![CDATA[  ]]></md_de_desc>
-      <md_de_url><![CDATA[  ]]></md_de_url>
-      <md_zh_title><![CDATA[  ]]></md_zh_title>
-      <md_zh_desc><![CDATA[  ]]></md_zh_desc>
-      <md_zh_url><![CDATA[  ]]></md_zh_url>
-      <md_fr_title><![CDATA[  ]]></md_fr_title>
-      <md_fr_desc><![CDATA[  ]]></md_fr_desc>
-      <md_fr_url><![CDATA[  ]]></md_fr_url>
-      <md_ko_title><![CDATA[  ]]></md_ko_title>
-      <md_ko_desc><![CDATA[  ]]></md_ko_desc>
-      <md_ko_url><![CDATA[  ]]></md_ko_url>
-      <md_it_title><![CDATA[  ]]></md_it_title>
-      <md_it_desc><![CDATA[  ]]></md_it_desc>
-      <md_it_url><![CDATA[  ]]></md_it_url>
-      <md_es_title><![CDATA[  ]]></md_es_title>
-      <md_es_desc><![CDATA[  ]]></md_es_desc>
-      <md_es_url><![CDATA[  ]]></md_es_url>
-      <md_source><![CDATA[  ]]></md_source>
-      <md_geo_assets><![CDATA[  ]]></md_geo_assets>
-    </coveo:metadata>
-    <md_pagesort>1</md_pagesort>
-  </url>
-  <url>
-    <loc>https://www.moleculardevices.com/en/assets/app-note/dd/3d-biology/novel-patient-derived-colorectal-cancer-organoid-platform-for-high-throughput-drug-discovery</loc>
-    <lastmod>2023-03-28T00:00:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <coveo:metadata>
-      <md_title><![CDATA[ Novel patient-derived colorectal cancer organoid platform for automated high-throughput drug discovery applications ]]></md_title>
-      <md_contenttype><![CDATA[ Application Note ]]></md_contenttype>
-      <md_pagetype>Resource</md_pagetype>
-      <md_img>https://www.moleculardevices.com/images/resource-icons/application-note.png</md_img>
-      <md_product><![CDATA[ 3D Bioprinting – BAB400 Bioprinter Automation Solution;ImageXpress Micro Confocal system;IN Carta Image Analysis Software;3D Ready Organoid Expansion Service;Organoids  ]]></md_product>
-      <md_application><![CDATA[ Cancer Research Solutions;Cell Imaging & Analysis;Drug Discovery and Development;Intestinal Organoids, 3D Microtissue Models;3d Bioprinting;Colorectal Cancer (CRC) Organoids;Organoids ]]></md_application>
-      <mdproductsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Bioprinter;3D Biology|3D Bioprinter|3D Bioprinting – BAB400 Bioprinter Automation Solution;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Micro Confocal system;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|IN Carta Image Analysis Software;3D Biology;3D Biology|Organoid Expansion Service;3D Biology|Organoid Expansion Service|3D Ready Organoid Expansion Service ]]></mdproductsdatacategory>
-      <mdapplicationsdatacategory><![CDATA[ Research Areas;Research Areas|Cancer Research Solutions;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis;Research Areas;Research Areas|Drug Discovery and Development;3D Cell Models;3D Cell Models|Intestinal Organoids, 3D Microtissue Models;3D Biology;3D Biology|3d Bioprinting;3D Cell Models;3D Cell Models|Colorectal Cancer (CRC) Organoids;3D Biology;3D Biology|Organoids ]]></mdapplicationsdatacategory>
       <md_country><![CDATA[  ]]></md_country>
       <md_lang><![CDATA[  ]]></md_lang>
       <md_de_title><![CDATA[  ]]></md_de_title>
@@ -66583,6 +66427,45 @@
     <md_pagesort>1</md_pagesort>
   </url>
   <url>
+    <loc>https://www.moleculardevices.com/newsroom/in-the-news/why-scaling-organoids-more-than-engineering-problem</loc>
+    <lastmod>2026-12-15T00:00:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <coveo:metadata>
+      <md_title><![CDATA[ Why scaling organoids is more than an engineering problem ]]></md_title>
+      <md_contenttype><![CDATA[ Publications ]]></md_contenttype>
+      <md_pagetype>Resource</md_pagetype>
+      <md_img>https://www.moleculardevices.com/images/resource-icons/document.png</md_img>
+      <md_product><![CDATA[ CellXpress.ai Automated Cell Culture System;3D Ready Organoid Expansion Service;3D Ready Cardioid Supplement Kits  ]]></md_product>
+      <md_application><![CDATA[ Organoids;Automated Cell Culture;Cell Imaging & Analysis ]]></md_application>
+      <mdproductsdatacategory><![CDATA[ 3D Biology;3D Biology|Automated Cell Culture System;3D Biology|Automated Cell Culture System|CellXpress.ai Automated Cell Culture System;3D Biology;3D Biology|Organoid Expansion Service;3D Biology|Organoid Expansion Service|3D Ready Organoid Expansion Service;3D Biology;3D Biology|3D Ready Cardioid;3D Biology|3D Ready Cardioid|3D Ready Cardioid Supplement Kits ]]></mdproductsdatacategory>
+      <mdapplicationsdatacategory><![CDATA[ 3D Biology;3D Biology|Organoids;Automated Cell Culture;Automated Cell Culture|Automated Cell Culture;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis ]]></mdapplicationsdatacategory>
+      <md_country><![CDATA[  ]]></md_country>
+      <md_lang><![CDATA[  ]]></md_lang>
+      <md_de_title><![CDATA[  ]]></md_de_title>
+      <md_de_desc><![CDATA[  ]]></md_de_desc>
+      <md_de_url><![CDATA[  ]]></md_de_url>
+      <md_zh_title><![CDATA[  ]]></md_zh_title>
+      <md_zh_desc><![CDATA[  ]]></md_zh_desc>
+      <md_zh_url><![CDATA[  ]]></md_zh_url>
+      <md_fr_title><![CDATA[  ]]></md_fr_title>
+      <md_fr_desc><![CDATA[  ]]></md_fr_desc>
+      <md_fr_url><![CDATA[  ]]></md_fr_url>
+      <md_ko_title><![CDATA[  ]]></md_ko_title>
+      <md_ko_desc><![CDATA[  ]]></md_ko_desc>
+      <md_ko_url><![CDATA[  ]]></md_ko_url>
+      <md_it_title><![CDATA[  ]]></md_it_title>
+      <md_it_desc><![CDATA[  ]]></md_it_desc>
+      <md_it_url><![CDATA[  ]]></md_it_url>
+      <md_es_title><![CDATA[  ]]></md_es_title>
+      <md_es_desc><![CDATA[  ]]></md_es_desc>
+      <md_es_url><![CDATA[  ]]></md_es_url>
+      <md_source><![CDATA[  ]]></md_source>
+      <md_geo_assets><![CDATA[  ]]></md_geo_assets>
+    </coveo:metadata>
+    <md_pagesort>1</md_pagesort>
+  </url>
+  <url>
     <loc>https://www.moleculardevices.com/sites/default/files/en/assets/scientific-posters/bpd/qpix-flex-workflow-automated-microbial-screening-hit-selection.pdf</loc>
     <lastmod>2025-10-01T07:05:40.000Z</lastmod>
     <changefreq>daily</changefreq>
@@ -74501,45 +74384,6 @@
     <md_pagesort>1</md_pagesort>
   </url>
   <url>
-    <loc>https://www.moleculardevices.com/sites/default/files/en/assets/scientific-posters/dd/3d-biology/automation-of-3d-bioprinting-assays-for-high-content-imaging-and-assessment-of-compound-effects.pdf</loc>
-    <lastmod>2023-03-23T17:13:14.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <coveo:metadata>
-      <md_title><![CDATA[ Automation of 3D bioprinting assays for high-content imaging and assessment of compound effects ]]></md_title>
-      <md_contenttype><![CDATA[ Scientific Poster ]]></md_contenttype>
-      <md_pagetype>Resource</md_pagetype>
-      <md_img>https://www.moleculardevices.com/images/resource-icons/scientific-poster.png</md_img>
-      <md_product><![CDATA[ 3D Bioprinting – BAB400 Bioprinter Automation Solution;ImageXpress Micro Confocal system;Laboratory Automation Solutions;MetaXpress software;3D Ready Organoid Expansion Service  ]]></md_product>
-      <md_application><![CDATA[ 3D Cell Models;Cancer Research Solutions;Cell Imaging & Analysis;Drug Discovery and Development;Organoid Innovation Center;Organoids;Patient-derived organoids (Tumoroids);Spheroids;3d Bioprinting ]]></md_application>
-      <mdproductsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Bioprinter;3D Biology|3D Bioprinter|3D Bioprinting – BAB400 Bioprinter Automation Solution;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Micro Confocal system;Lab Automation;Lab Automation|Lab Automation;Lab Automation|Lab Automation|Laboratory Automation Solutions;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|MetaXpress software;3D Biology;3D Biology|Organoid Expansion Service;3D Biology|Organoid Expansion Service|3D Ready Organoid Expansion Service ]]></mdproductsdatacategory>
-      <mdapplicationsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Cell Models;Research Areas;Research Areas|Cancer Research Solutions;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis;Research Areas;Research Areas|Drug Discovery and Development;Research Areas;Research Areas|Organoid Innovation Center;3D Biology;3D Biology|Organoids;3D Cell Models;3D Cell Models|Patient-derived organoids (Tumoroids);3D Biology;3D Biology|Spheroids;3D Biology;3D Biology|3d Bioprinting ]]></mdapplicationsdatacategory>
-      <md_country><![CDATA[  ]]></md_country>
-      <md_lang><![CDATA[  ]]></md_lang>
-      <md_de_title><![CDATA[  ]]></md_de_title>
-      <md_de_desc><![CDATA[  ]]></md_de_desc>
-      <md_de_url><![CDATA[  ]]></md_de_url>
-      <md_zh_title><![CDATA[  ]]></md_zh_title>
-      <md_zh_desc><![CDATA[  ]]></md_zh_desc>
-      <md_zh_url><![CDATA[  ]]></md_zh_url>
-      <md_fr_title><![CDATA[  ]]></md_fr_title>
-      <md_fr_desc><![CDATA[  ]]></md_fr_desc>
-      <md_fr_url><![CDATA[  ]]></md_fr_url>
-      <md_ko_title><![CDATA[  ]]></md_ko_title>
-      <md_ko_desc><![CDATA[  ]]></md_ko_desc>
-      <md_ko_url><![CDATA[  ]]></md_ko_url>
-      <md_it_title><![CDATA[  ]]></md_it_title>
-      <md_it_desc><![CDATA[  ]]></md_it_desc>
-      <md_it_url><![CDATA[  ]]></md_it_url>
-      <md_es_title><![CDATA[  ]]></md_es_title>
-      <md_es_desc><![CDATA[  ]]></md_es_desc>
-      <md_es_url><![CDATA[  ]]></md_es_url>
-      <md_source><![CDATA[ MD ]]></md_source>
-      <md_geo_assets><![CDATA[  ]]></md_geo_assets>
-    </coveo:metadata>
-    <md_pagesort>1</md_pagesort>
-  </url>
-  <url>
     <loc>https://www.moleculardevices.com/sites/default/files/en/assets/scientific-posters/dd/img/novel-analysis-of-neural-outgrowth-in-3d-human-brain-micro-tissues.pdf</loc>
     <lastmod>2023-03-23T17:13:12.000Z</lastmod>
     <changefreq>daily</changefreq>
@@ -78375,45 +78219,6 @@
       <md_application><![CDATA[ 3D Cell Models;Cancer Research Solutions;Cell Imaging & Analysis;Cell Painting;Drug Discovery and Development;Breast Cancer Organoids ]]></md_application>
       <mdproductsdatacategory><![CDATA[ Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|Advanced Cloud-Based Analytics with StratoMineR;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Confocal HT.ai;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|IN Carta Image Analysis Software;Lab Automation;Lab Automation|Lab Automation;Lab Automation|Lab Automation|Laboratory Automation Solutions ]]></mdproductsdatacategory>
       <mdapplicationsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Cell Models;Research Areas;Research Areas|Cancer Research Solutions;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis;Cellular Imaging Systems;Cellular Imaging Systems|Cell Painting;Research Areas;Research Areas|Drug Discovery and Development;3D Cell Models;3D Cell Models|Breast Cancer Organoids ]]></mdapplicationsdatacategory>
-      <md_country><![CDATA[  ]]></md_country>
-      <md_lang><![CDATA[  ]]></md_lang>
-      <md_de_title><![CDATA[  ]]></md_de_title>
-      <md_de_desc><![CDATA[  ]]></md_de_desc>
-      <md_de_url><![CDATA[  ]]></md_de_url>
-      <md_zh_title><![CDATA[  ]]></md_zh_title>
-      <md_zh_desc><![CDATA[  ]]></md_zh_desc>
-      <md_zh_url><![CDATA[  ]]></md_zh_url>
-      <md_fr_title><![CDATA[  ]]></md_fr_title>
-      <md_fr_desc><![CDATA[  ]]></md_fr_desc>
-      <md_fr_url><![CDATA[  ]]></md_fr_url>
-      <md_ko_title><![CDATA[  ]]></md_ko_title>
-      <md_ko_desc><![CDATA[  ]]></md_ko_desc>
-      <md_ko_url><![CDATA[  ]]></md_ko_url>
-      <md_it_title><![CDATA[  ]]></md_it_title>
-      <md_it_desc><![CDATA[  ]]></md_it_desc>
-      <md_it_url><![CDATA[  ]]></md_it_url>
-      <md_es_title><![CDATA[  ]]></md_es_title>
-      <md_es_desc><![CDATA[  ]]></md_es_desc>
-      <md_es_url><![CDATA[  ]]></md_es_url>
-      <md_source><![CDATA[ MD ]]></md_source>
-      <md_geo_assets><![CDATA[  ]]></md_geo_assets>
-    </coveo:metadata>
-    <md_pagesort>1</md_pagesort>
-  </url>
-  <url>
-    <loc>https://www.moleculardevices.com/sites/default/files/en/assets/scientific-posters/dd/3d-biology/automation-for-organoid-assays-an-integrated-system-with-high-content-imaging.pdf</loc>
-    <lastmod>2022-11-22T05:44:37.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <coveo:metadata>
-      <md_title><![CDATA[ Automation for organoid assays – An integrated system with high-content imaging ]]></md_title>
-      <md_contenttype><![CDATA[ Scientific Poster ]]></md_contenttype>
-      <md_pagetype>Resource</md_pagetype>
-      <md_img>https://www.moleculardevices.com/images/resource-icons/scientific-poster.png</md_img>
-      <md_product><![CDATA[ ImageXpress Confocal HT.ai;IN Carta Image Analysis Software;Laboratory Automation Solutions;MetaXpress software;3D Ready Organoid Expansion Service;3D Bioprinting – BAB400 Bioprinter Automation Solution  ]]></md_product>
-      <md_application><![CDATA[ 3D Cell Models;Cancer Research Solutions;Cell Health: Viability, Proliferation, Cytotoxicity, and Cellular Function;Cell Imaging & Analysis;Drug Discovery and Development;Organoid Innovation Center;Organoids;Patient-derived organoids (Tumoroids);Disease Modeling;3d Bioprinting ]]></md_application>
-      <mdproductsdatacategory><![CDATA[ Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|ImageXpress Confocal HT.ai;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|IN Carta Image Analysis Software;Lab Automation;Lab Automation|Lab Automation;Lab Automation|Lab Automation|Laboratory Automation Solutions;Cellular Imaging Systems;Cellular Imaging Systems|High-Content Imaging & Analysis;Cellular Imaging Systems|High-Content Imaging & Analysis|MetaXpress software;3D Biology;3D Biology|Organoid Expansion Service;3D Biology|Organoid Expansion Service|3D Ready Organoid Expansion Service;3D Biology;3D Biology|3D Bioprinter;3D Biology|3D Bioprinter|3D Bioprinting – BAB400 Bioprinter Automation Solution ]]></mdproductsdatacategory>
-      <mdapplicationsdatacategory><![CDATA[ 3D Biology;3D Biology|3D Cell Models;Research Areas;Research Areas|Cancer Research Solutions;Microplate Readers;Microplate Readers|Cell Health: Viability, Proliferation, Cytotoxicity, and Cellular Function;Cellular Imaging Systems;Cellular Imaging Systems|Cell Imaging & Analysis;Research Areas;Research Areas|Drug Discovery and Development;Research Areas;Research Areas|Organoid Innovation Center;3D Biology;3D Biology|Organoids;3D Cell Models;3D Cell Models|Patient-derived organoids (Tumoroids);Research Areas;Research Areas|Disease Modeling;3D Biology;3D Biology|3d Bioprinting ]]></mdapplicationsdatacategory>
       <md_country><![CDATA[  ]]></md_country>
       <md_lang><![CDATA[  ]]></md_lang>
       <md_de_title><![CDATA[  ]]></md_de_title>
@@ -219858,4 +219663,4 @@ MiniMax™ 300 Imaging Cytometer and SoftMax® Pro 7.6 GxP Software ]]></md_titl
     <md_pagesort>1</md_pagesort>
   </url>
 </urlset>
-<!-- build timestamp: 2026-12-11T12:15:30.237Z -->
+<!-- build timestamp: 2026-12-16T08:11:28.214Z -->
