@@ -40,10 +40,13 @@ export default async function decorateArticles(block) {
   const validFragments = fragments.filter(Boolean);
   block.append(...validFragments);
 
-  await Promise.all(validFragments.map((wrapper, i) => {
+  /* await Promise.all(validFragments.map((wrapper, i) => {
     const postType = i === 0 ? 'publications' : 'blog';
     return decoratePost(wrapper, postType);
-  }));
+  })); */
+    await Promise.all(validFragments.map(
+    (wrapper) => decoratePost(wrapper, ['publications', 'blog']),
+  ));
 
   createCarousel(block, [...block.children], styleConfig);
 }

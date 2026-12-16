@@ -3,12 +3,24 @@ import ffetch from '../../scripts/ffetch.js';
 import { createOptimizedPicture } from '../../scripts/lib-franklin.min.js';
 import { a, div, span } from '../../scripts/dom-helpers.js';
 
-async function getPostList(type, postUrls) {
+/* async function getPostList(type, postUrls) {
   return ffetch('/query-index.json')
     .sheet(type)
     .filter(({ path }) => postUrls.find((postUrl) => postUrl.indexOf(path) >= 0))
     .limit(4)
     .all();
+} */
+
+async function getPostList(types, postUrls) {
+  const paths = new Set(postUrls.map((url) => new URL(url).pathname));
+
+  const results = await Promise.all([].concat(types).map((type) => ffetch('/query-index.json')
+    .sheet(type)
+    .filter(({ path }) => paths.has(path))
+    .limit(paths.size)
+    .all()));
+
+  return results.flat();
 }
 
 function isParamExist(property) {
