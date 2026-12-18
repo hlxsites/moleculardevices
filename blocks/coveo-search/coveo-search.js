@@ -5,7 +5,7 @@ import { getCookie, loadScript } from '../../scripts/scripts.min.js';
 
 export const ALL_LOCALES = ['de', 'es', 'fr', 'it', 'ko', 'zh'];
 const organizationId = 'moleculardevicesproductionca45f5xc';
-const coveoToken = 'xxd4878081-5099-4f8c-98a1-6ed5c5399e12';
+const coveoToken = 'xx0031687a-6561-40b5-a510-dcacfd29f496';
 
 function getCategoriesBasedOnProfile(userProfile) {
   const CUSTOMER_ACCESS_LEVEL_CATEGORY = 'Customer';
