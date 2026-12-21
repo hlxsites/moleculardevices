@@ -66,7 +66,7 @@ export default async function decorate(block) {
   const link = block.querySelector('a');
   const featuredPath = link ? new URL(link.href).pathname : null;
 
-    const data = await getData(); // shared, cached request
+  const data = await getData(); // shared, cached request
   const upcoming = [...(data?.events || [])].sort(compareEvents);
 
   let match = upcoming.find((event) => event.path === featuredPath);
@@ -79,7 +79,8 @@ export default async function decorate(block) {
 
   match = match || upcoming[0];
 
-  if (!match) {
+  if(!match){
+    // eslint-disable-next-line no-console
     console.warn('event-banner: no events found for', featuredPath);
     block.remove();
     return;
@@ -96,4 +97,3 @@ export default async function decorate(block) {
   eventBanner.classList.add(...block.classList);
   block.replaceWith(eventBanner);
 }
-

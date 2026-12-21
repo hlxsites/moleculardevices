@@ -63,11 +63,10 @@ const PRIORITYMAPPING = {
   Category: 0.2,
 };
 
-
 async function getData() {
   const limit = 1000;
   let offset = 0;
-  let allData = [];
+  const allData = [];
   let total = Infinity;
 
   while (offset < total) {
@@ -88,7 +87,7 @@ async function getData() {
 
           if (res.statusCode !== 200) {
             return reject(new Error(
-              `HTTP ${res.statusCode}: ${body || 'Empty response'}`
+              `HTTP ${res.statusCode}: ${body || 'Empty response'}`,
             ));
           }
 
@@ -128,10 +127,9 @@ async function getData() {
 
   return {
     data: allData,
-    total: allData.length
+    total: allData.length,
   };
 }
-
 
 async function getCoveoIcons() {
   return new Promise((resolve) => {

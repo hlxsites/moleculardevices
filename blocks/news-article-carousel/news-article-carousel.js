@@ -1,8 +1,10 @@
 import { div } from '../../scripts/dom-helpers.js';
 import { fetchFragment } from '../../scripts/scripts.min.js';
-import decoratePost from '../featured-posts/featured-posts.js';
+import decoratePost, { getPostList } from '../featured-posts/featured-posts.js';
 import { createCarousel } from '../carousel/carousel.js';
 import { decorateButtons } from '../../scripts/lib-franklin.min.js';
+
+const POST_TYPES = ['publications', 'blog'];
 
 const styleConfig = {
   cssFiles: ['/blocks/featured-posts/featured-posts.css'],
@@ -16,10 +18,9 @@ const styleConfig = {
   ],
 };
 
-// eslint-disable-next-line consistent-return
 export default async function decorateArticles(block) {
   const fragmentPaths = [...block.querySelectorAll('a')].map((a) => new URL(a.href).pathname);
-  if (fragmentPaths.length === 0) return '';
+  if (fragmentPaths.length === 0) return;
 
   block.innerHTML = '';
   const fragments = await Promise.all(
@@ -40,10 +41,14 @@ export default async function decorateArticles(block) {
   const validFragments = fragments.filter(Boolean);
   block.append(...validFragments);
 
-  await Promise.all(validFragments.map((wrapper, i) => {
-    const postType = i === 0 ? 'publications' : 'blog';
-    return decoratePost(wrapper, postType);
-  }));
+  const allUrls = validFragments.flatMap(
+    (wrapper) => [...wrapper.querySelectorAll('a:not(.button)')].map((link) => link.href),
+  );
+  const postList = await getPostList(POST_TYPES, allUrls);
+
+  await Promise.all(
+    validFragments.map((wrapper) => decoratePost(wrapper, POST_TYPES, postList)),
+  );
 
   createCarousel(block, [...block.children], styleConfig);
 }
