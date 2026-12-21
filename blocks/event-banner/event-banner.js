@@ -79,7 +79,8 @@ export default async function decorate(block) {
 
   match = match || upcoming[0];
 
-  if (!match) {
+    if (!match) {
+    // eslint-disable-next-line no-console
     console.warn('event-banner: no events found for', featuredPath);
     block.remove();
     return;
