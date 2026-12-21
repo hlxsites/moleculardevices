@@ -66,7 +66,7 @@ export default async function decorate(block) {
   const link = block.querySelector('a');
   const featuredPath = link ? new URL(link.href).pathname : null;
 
-    const data = await getData(); // shared, cached request
+  const data = await getData(); // shared, cached request
   const upcoming = [...(data?.events || [])].sort(compareEvents);
 
   let match = upcoming.find((event) => event.path === featuredPath);
@@ -96,4 +96,3 @@ export default async function decorate(block) {
   eventBanner.classList.add(...block.classList);
   block.replaceWith(eventBanner);
 }
-

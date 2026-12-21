@@ -11,16 +11,30 @@ import { a, div, span } from '../../scripts/dom-helpers.js';
     .all();
 } */
 
-async function getPostList(types, postUrls) {
-  const paths = new Set(postUrls.map((url) => new URL(url).pathname));
+const normalize = (p) => p.replace(/\.html$/, '').replace(/\/$/, '') || '/';
 
-  const results = await Promise.all([].concat(types).map((type) => ffetch('/query-index.json')
-    .sheet(type)
-    .filter(({ path }) => paths.has(path))
-    .limit(paths.size)
-    .all()));
+async function scanSheet(type, remaining, found) {
+  // eslint-disable-next-line no-restricted-syntax
+  for await (const entry of ffetch('/query-index.json').sheet(type)) {
+    if (!remaining.size) break; // everything found, stop fetching more chunks
+    const key = normalize(entry.path);
+    if (remaining.has(key)) {
+      found.push(entry);
+      remaining.delete(key);
+    }
+  }
+}
 
-  return results.flat();
+export async function getPostList(types, postUrls) {
+  const remaining = new Set(
+    postUrls.map((url) => normalize(new URL(url, window.location.origin).pathname)),
+  );
+  const found = [];
+
+  await Promise.all(
+    [].concat(types).filter(Boolean).map((type) => scanSheet(type, remaining, found)),
+  );
+  return found;
 }
 
 function isParamExist(property) {
@@ -30,8 +44,11 @@ function isParamExist(property) {
 
 export function createFeaturedArticlePost(wrapper, index, querySheet) {
   const link = wrapper?.querySelector('a');
+  if (!link) return;
+
   const postWrapper = wrapper.parentElement;
-  const postItem = querySheet.find((post) => new URL(link.href).pathname === post.path);
+  const linkPath = normalize(new URL(link.href).pathname);
+  const postItem = querySheet.find((post) => normalize(post.path) === linkPath);
 
   if (!postItem) {
     console.warn('No matching post found for link:', link.href);
@@ -61,13 +78,13 @@ export function createFeaturedArticlePost(wrapper, index, querySheet) {
   if (dataPublisher) wrapper.appendChild(span(` | ${dataPublisher}`));
 }
 
-export default async function decoratePost(block, postType = '') {
+export default async function decoratePost(block, postType = '', postList = null) {
   const anchorList = block.querySelectorAll('a');
-  const postUrls = [...anchorList].map((link) => link.href);
-  const postUrlsList = await getPostList(postType, postUrls);
+  const list = postList
+    || await getPostList(postType, [...anchorList].map((link) => link.href));
 
   anchorList.forEach((link, idx) => {
     const wrapper = link.closest('div') || link.parentElement;
-    createFeaturedArticlePost(wrapper, idx, postUrlsList);
+    createFeaturedArticlePost(wrapper, idx, list);
   });
 }
