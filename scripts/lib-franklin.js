@@ -469,7 +469,24 @@ export function decorateBlock(block) {
     if (section) section.classList.add(`${shortBlockName}-container`);
 
     decorateBlockLocale(decoratedBlock);
+    decorateBlockOnelink(decoratedBlock);
   }
+}
+
+/**
+ * Applies OneLink show/hide variants of a block to its wrapper
+ * @param {Element} block The block element
+ */
+function decorateBlockOnelink(block) {
+  const isFooterBlock = block.closest('.footer');
+
+  [...block.classList].forEach((blockClass) => {
+    const onelinkClass = mapOnelinkClass(blockClass);
+    if (onelinkClass === blockClass) return;
+
+    if (isFooterBlock) block.classList.add(onelinkClass);
+    block.parentElement.classList.add(onelinkClass);
+  });
 }
 
 /**
