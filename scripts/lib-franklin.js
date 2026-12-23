@@ -459,6 +459,8 @@ export function decorateBlock(block) {
 
   if (shortBlockName) {
     decoratedBlock.classList.add('block');
+    // onelinkhide-zh -> OneLinkHide_zh (other classes stay as they are)
+    decoratedBlock.className = [...decoratedBlock.classList].map(mapOnelinkClass).join(' ');
     decoratedBlock.setAttribute('data-block-name', shortBlockName);
     decoratedBlock.setAttribute('data-block-status', 'initialized');
 
@@ -471,6 +473,7 @@ export function decorateBlock(block) {
     decorateBlockLocale(decoratedBlock);
   }
 }
+
 
 /**
  * Extracts the config from a block.
