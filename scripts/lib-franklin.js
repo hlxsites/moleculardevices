@@ -459,6 +459,8 @@ export function decorateBlock(block) {
 
   if (shortBlockName) {
     decoratedBlock.classList.add('block');
+    // onelinkhide-zh -> OneLinkHide_zh (other classes stay as they are)
+    decoratedBlock.className = [...decoratedBlock.classList].map(mapOnelinkClass).join(' ');
     decoratedBlock.setAttribute('data-block-name', shortBlockName);
     decoratedBlock.setAttribute('data-block-status', 'initialized');
 
@@ -469,25 +471,9 @@ export function decorateBlock(block) {
     if (section) section.classList.add(`${shortBlockName}-container`);
 
     decorateBlockLocale(decoratedBlock);
-    decorateBlockOnelink(decoratedBlock);
   }
 }
 
-/**
- * Applies OneLink show/hide variants of a block to its wrapper
- * @param {Element} block The block element
- */
-function decorateBlockOnelink(block) {
-  const isFooterBlock = block.closest('.footer');
-
-  [...block.classList].forEach((blockClass) => {
-    const onelinkClass = mapOnelinkClass(blockClass);
-    if (onelinkClass === blockClass) return;
-
-    if (isFooterBlock) block.classList.add(onelinkClass);
-    block.parentElement.classList.add(onelinkClass);
-  });
-}
 
 /**
  * Extracts the config from a block.
