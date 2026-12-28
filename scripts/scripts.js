@@ -963,7 +963,7 @@ function addHreflangTags() {
     { lang: 'fr', href: 'https://fr.moleculardevices.com' },
     { lang: 'it', href: 'https://it.moleculardevices.com' },
     { lang: 'ko', href: 'https://ko.moleculardevices.com' },
-    { lang: 'zh', href: 'https://www.moleculardevices.com.cn' },
+    { lang: 'zh-cn', href: 'https://www.moleculardevices.com.cn' },
   ];
 
   baseHreflangs.forEach((hl) => {
