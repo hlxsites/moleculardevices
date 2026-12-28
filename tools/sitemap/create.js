@@ -8,13 +8,13 @@ const QUERY_INDEX_URL = 'https://www.moleculardevices.com/query-index.json?sheet
 
 const hreflangMap = [
   ['en', { baseUrl: 'https://www.moleculardevices.com' }],
-  ['x-default', { baseUrl: 'https://www.moleculardevices.com' }],
   ['de', { baseUrl: 'https://de.moleculardevices.com' }],
   ['it', { baseUrl: 'https://it.moleculardevices.com' }],
   ['es', { baseUrl: 'https://es.moleculardevices.com' }],
   ['fr', { baseUrl: 'https://fr.moleculardevices.com' }],
   ['ko', { baseUrl: 'https://ko.moleculardevices.com' }],
   ['zh-cn', { baseUrl: 'https://www.moleculardevices.com.cn' }],
+  ['x-default', { baseUrl: 'https://www.moleculardevices.com' }],
   
 ];
 
