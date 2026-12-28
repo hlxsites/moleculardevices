@@ -7,7 +7,7 @@ const QUERY_INDEX_URL = 'https://www.moleculardevices.com/query-index.json?sheet
 // const LOCALE_URL = 'https://www.moleculardevices.com';
 
 const hreflangMap = [
-  //['en', { baseUrl: 'https://www.moleculardevices.com' }],
+  ['en', { baseUrl: 'https://www.moleculardevices.com' }],
   ['x-default', { baseUrl: 'https://www.moleculardevices.com' }],
   ['de', { baseUrl: 'https://de.moleculardevices.com' }],
   ['it', { baseUrl: 'https://it.moleculardevices.com' }],
